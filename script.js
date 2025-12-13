@@ -10,13 +10,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDai3VG55xiyWxrGwWcAv43p5VCek8BD3E",
-  authDomain: "jasher-angkasa.firebaseapp.com",
-  projectId: "jasher-angkasa",
-  storageBucket: "jasher-angkasa.firebasestorage.app",
-  messagingSenderId: "1025627155306",
-  appId: "1:1025627155306:web:1cc93d9d97009462a4d313",
-  measurementId: "G-VE75KD2EYG"
+    apiKey: "AIzaSyDi646FJnulEv5gyhQETg5VkVCGZvTUZm4",
+    authDomain: "database-jasher-new.firebaseapp.com",
+    projectId: "database-jasher-new",
+    storageBucket: "database-jasher-new.firebasestorage.app",
+    messagingSenderId: "891471113116",
+    appId: "1:891471113116:web:71b603091e717d0c433659",
+    measure: "G-3X132SE3RE"
 };
 
 const app = initializeApp(firebaseConfig);
