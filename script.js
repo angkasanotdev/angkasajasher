@@ -212,7 +212,7 @@ function startBlacklistListener() {
 
 // ================= LEADERBOARD (dari USERS) =================
 function startLeaderboardListener() {
-  const q = query(collection(db, "leaderboard"), orderBy("poinJasher", "desc"), limit(20));
+  const q = query(collection(db, "leaderboard"), orderBy("points", "desc"), limit(20));
 
   onSnapshot(q, (snap) => {
     leaderboardList.innerHTML = "";
@@ -237,10 +237,10 @@ function startLeaderboardListener() {
       row.style.justifyContent = "space-between";
       row.style.padding = "4px 0";
       row.innerHTML = `
-        <div style="flex:2">${escapeHtml(u.username || doc.id)}</div>
-        <div style="flex:1;text-align:center">${u.poinJasher || 0}</div>
-        <div style="flex:1;text-align:center">${u.jumlahGroup || 0}</div>
-        <div style="flex:1;text-align:center">${u.premium?.active ? "Premium" : "Free"}</div>
+        <div style="flex:2">${escapeHtml(u.name || doc.id)}</div>
+        <div style="flex:1;text-align:center">${u.points || 0}</div>
+        <div style="flex:1;text-align:center">${u.groupCount || 0}</div>
+        <div style="flex:1;text-align:center">${u.role === "premium" ? "Premium" : "Free"}</div>
       `;
       leaderboardList.appendChild(row);
     });
