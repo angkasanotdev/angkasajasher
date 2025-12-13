@@ -212,7 +212,7 @@ function startBlacklistListener() {
 
 // ================= LEADERBOARD (dari USERS) =================
 function startLeaderboardListener() {
-  const q = query(collection(db, "users"), orderBy("poinJasher", "desc"), limit(20));
+  const q = query(collection(db, "leaderboard"), orderBy("poinJasher", "desc"), limit(20));
 
   onSnapshot(q, (snap) => {
     leaderboardList.innerHTML = "";
